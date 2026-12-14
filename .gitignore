@@ -1,3 +1,25 @@
+# OS / IDE
 .DS_Store
 Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary files and logs
 *.tmp
+*.log
+
+# Local Neo4j DBMS stores and transaction logs (do not commit local databases)
+**/data/databases/
+**/data/transactions/
+**/data/dbms/
+**/logs/
+
+# Local Neo4j import staging area; source CSVs live in data/processed/
+**/import/*
+!**/import/.gitkeep
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
